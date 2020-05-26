@@ -2,4 +2,18 @@
 2. Afterwards your PR should appear [here](https://github.com/KITmetricslab/covid19-forecast-hub-de/pulls).
 3. Several minutes after you submit your PR, you will be able to check if your PR has passed or failed.
    * If your PR has passed, your PR is complete.
-   * If your PR has failed, proceed to step 5
+   * If your PR has failed, proceed to step 4
+4. Click on "details":
+
+   ![image](https://user-images.githubusercontent.com/62434864/82876713-8023bf00-9f39-11ea-97c3-d097cf5175a3.png)
+
+5. Click on "The build":
+
+   ![image](https://user-images.githubusercontent.com/62434864/82876868-b9f4c580-9f39-11ea-9fb3-dd03d20aee4b.png)
+
+6. Navigate to the end of the log.
+
+7. Check for "ERROR", debug, and try again
+   
+   ![image](https://user-images.githubusercontent.com/62434864/82877468-823a4d80-9f3a-11ea-980e-6fe7e2d1fb6c.png)
+   
