@@ -1,0 +1,3 @@
+This document lays out the COVID Forecast Hub DE protocol for accepting new data. Anyone with write access to the repository can add new raw data or other code as needed. However, for accepting new forecast data we have the following protocols in place.
+
+To ensure a standardized data format across all participating teams, new forecast data has to be submitted using via pull requests from a forked version of this repository. 
