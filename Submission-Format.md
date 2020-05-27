@@ -10,7 +10,7 @@ These instructions provide detail about the
 [data format](#Data-formatting) as well as the
 [meta-data](#Metadata) that each model should provide.
 
-For a detailed step by step guide on how to perform the pull request, please refer to the section [Upload Submission](https://github.com/dwolffram/covid19-forecast-hub-de/wiki/Upload-Submission).
+For a detailed step by step guide on how to perform the pull request, please refer to the section [Upload Submission](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Upload-Submission).
 
 
 ## Data formatting
@@ -251,10 +251,10 @@ When a pull request is submitted,
 the data are validated through [Travis CI](https://travis-ci.org/) which runs
 the tests in [test-formatting.py](https://github.com/KITmetricslab/covid19-forecast-hub-de/blob/master/code/validation/test-formatting.py).
 The intent for these tests are to validate the requirements above and 
-specifically enumerated [on the wiki](https://github.com/dwolffram/covid19-forecast-hub-de/wiki/Validation-Checks).
+specifically enumerated [on the wiki](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Validation-Checks).
 Please [let us know](https://github.com/KITmetricslab/covid19-forecast-hub-de/issues) 
 if the wiki is inaccurate.
 
 If the pull request fails, please 
-[follow these instructions](https://github.com/dwolffram/covid19-forecast-hub-de/wiki/Troubleshooting-Pull-Requests)
+[follow these instructions](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Troubleshooting-Pull-Requests)
 for details on how to troubleshoot.
