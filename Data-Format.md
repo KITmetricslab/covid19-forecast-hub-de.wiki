@@ -1,0 +1,17 @@
+_This is an adapted version of materials provided by the US COVID-19 Forecast Hub under the MIT license (https://github.com/reichlab/covid19-forecast-hub#data-model)_
+
+Most groups are providing their forecasts in a quantile-based format. We have developed a general data model that can be used to represent all of the forecasts that have been made publicly available. The tabular version of the data model is a simple, long-form data format, with six required columns and several optional columns:
+
+![example](https://user-images.githubusercontent.com/25206417/83005665-605fca00-a011-11ea-9c97-bbc153411f6b.JPG)
+_You can find an example forecast in [this folder](https://github.com/KITmetricslab/covid19-forecast-hub-de/tree/master/data-processed/ABC-exampleModel1)._
+
+* `forecast_date`: the date on which the submitted forecast data was made available in `YYYY-MM-DD` format. In general, this will typically be the date on which the model finishes running and produces the standard formatted file. `forecast_date `should correspond and be redundant with the date in the filename, but is included here by request from some analysts. We will enforce that the forecast_date for a file must be either the date on which the file was submitted to the repository or the previous day. Exceptions will be made for legitimate extenuating circumstances.
+* `target`: a unique id for the target
+* `target_end_date`: the date corresponding to the end time of the target, in `YYYY-MM-DD` format. E.g. if the target is `"1 wk ahead inc death"` and this forecast is submitted on Monday `2020-04-20`, then this field should correspond to the Saturday that ends the current week `2020-04-25`. See details about date formatting in the section [Submission Format](https://github.com/dwolffram/covid19-forecast-hub-de/wiki/Submission-Format).
+* `location`: a unique id for the location (we have standardized to FIPS codes, see details [here](https://github.com/dwolffram/covid19-forecast-hub-de/wiki/Submission-Format#location).)
+* `location_name`: (optional) if desired to have a human-readable name for the location, this column may be specified. Note that the location column will be considered to be authoritative and for programmatic reading and importing of data, this column will be ignored.
+* `type`: one of either `"point"` or `"quantile"`.
+* `quantile`: a value between 0 and 1 (inclusive), stating which quantile is displayed in this row. if `type=="point"` then `NA`.
+* `value`: a numeric value representing the value of the quantile function evaluated at the probability specified in quantile
+
+For example, if `quantile` is 0.3 and `value` is 10, then this row is saying that the 30th percentile of the distribution is 10. If `type` is `"point"` and `value` is 15, then this row is saying that the point estimate from this model is 15.
