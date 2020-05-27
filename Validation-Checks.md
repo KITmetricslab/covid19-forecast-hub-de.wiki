@@ -6,7 +6,12 @@ Validation of data in the data-processed directory is performed by the function 
 
 * validates csv rows at the row level:
   * checks each row has same # columns as header
-  * requires location be in locations.csv
+  * requires location to be one of the following FIPS codes:
+    ```r
+    ["GM", "GM01", "GM02", "GM03", "GM04", "GM05", "GM06", "GM07", "GM08", "GM09", "GM10", "GM11", "GM12", "GM13", "GM14", 
+    "GM15", "GM16"]
+    ```
+    The FIPS code - "Bundesland" mapping can be found [here].(https://en.wikipedia.org/wiki/List_of_FIPS_region_codes_(G%E2%80%93I)#GM:_Germany)
   * validates target name:
     ```r
     paste(-1:130, "day ahead inc death")
