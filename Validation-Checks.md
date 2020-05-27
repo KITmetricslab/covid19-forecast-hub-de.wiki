@@ -1,15 +1,6 @@
 # Current Validation checks
 Validation of data in the data-processed directory is performed by the function test-formatting.py. That function does these checks:
 
-* validates metadata (In progress)
-  * proper yaml format
-  * includes: team_name,team_abbr, model_name, model_abbr, methods
-  * methods is under 200 characters
-  * forecast_startdate is date
-  * this_model_is_an_ensemble and this_model_is_unconditional are boolean
-  * model_name needs to be distinct from any already existing model_name
-  * model_abbr needs to be distinct from any already existing model_abbr
-
 * validates header
   * checks for required columns: location, target, type, quantile, value (required for zoltpy) plus these covid19 ones: forecast_date, target_end_date
 
@@ -26,7 +17,6 @@ Validation of data in the data-processed directory is performed by the function 
     ```
   * validates forecast_date and target_end_date format
   * validates "__ day ahead" or "__ week ahead" step ahead increments are integers
-  * validates date alignment as documented in the issue add additional validations
   * validates quantiles are in these 23 values:
 
     ```r
@@ -42,3 +32,12 @@ Validation of data in the data-processed directory is performed by the function 
 
 * validates quantiles as a group:
   * there must be exactly one point prediction for each location/target pair
+
+* validates metadata (In progress)
+  * proper yaml format
+  * includes: team_name,team_abbr, model_name, model_abbr, methods
+  * methods is under 200 characters
+  * forecast_startdate is date
+  * this_model_is_an_ensemble and this_model_is_unconditional are boolean
+  * model_name needs to be distinct from any already existing model_name
+  * model_abbr needs to be distinct from any already existing model_abbr
