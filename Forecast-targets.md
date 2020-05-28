@@ -2,6 +2,8 @@ _The following is based on an ecerpt of materials provided by the US COVID-19 Fo
 
 We currently focus on national-level COVID-19 death forecasts (i.e. for the whole of Germany). We intend to add other targets, including targets stratified by Bundesland, in the near future. The following describes how the targets for incident and cumulative deaths are defined.
 
+Note that we also encourage teams to provide the last two observed values for each forecast target with `type = "observed"` and `target = "-1 <wk or day> ahead <target>"` or `"0 <wk or day> ahead <target>"`.
+
 There is also [a csv file](https://github.com/KITmetricslab/covid19-forecast-hub-de/blob/master/template/covid19-death-forecast-dates.csv) describing forecast collection dates and dates to which the different week-ahead forecasts refer.
 
 #### N day ahead cum death
