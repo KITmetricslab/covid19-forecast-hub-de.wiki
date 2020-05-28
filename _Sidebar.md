@@ -6,3 +6,4 @@
    * [Submission via github and commandline](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Submission-via-github-and-commandline)
    * [Troubleshooting Pull Requests](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Troubleshooting-Pull-Requests)
    * [Validation Checks](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Validation-Checks)
+   * [Licensing](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Licensing)
