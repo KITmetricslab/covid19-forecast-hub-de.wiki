@@ -1,1 +1,56 @@
-This page summarizes
+_This is an adapted version of [materials](https://github.com/reichlab/covid19-forecast-hub/blob/master/data-processed/README.md) provided by the US COVID-19 Forecast Hub under the MIT license._
+
+This page is intended to provide teams with all the information they need to submit forecasts.
+
+## Where to store forecasts?
+
+Forecasts submitted directly by teams need to go to the [data-processed/](data-processed/) folder. For each combination of team and model (teams can in principle submit forecasts from several models), a subdirectory of the form
+
+    team-model
+
+has to be created, where 
+
+- `team` is the teamname and 
+- `model` is the name of your model. 
+
+Both team and model should be less than 15 characters and not include hyphens.
+
+## Which files to submit?
+
+Submissions of teams comprise several types of files.
+
+### Metadata 
+
+Participating teams must provide a metadata file (see [example](https://github.com/KITmetricslab/covid19-forecast-hub-de/blob/master/data-processed/ABC-exampleModel1/metadata-ABC-exampleModel1.txt)), 
+including methodological detail about their approach.
+
+The metadata file should have the following format
+
+    metadata-team-model.txt
+    
+### License (optional)
+
+If you would like to include a license file, 
+please use the following format
+
+    LICENSE-team.txt
+
+### Forecast files
+
+Each forecast file within the subdirectory should have the following format
+
+    YYYY-MM-DD-Germany-team-model.csv
+    
+where
+
+- `YYYY` is the 4 digit year, 
+- `MM` is the 2 digit month,
+- `DD` is the 2 digit day,
+- `team` is the teamname, and
+- `model` is the name of your model. 
+
+The date YYYY-MM-DD is the date the forecasts were made from your model, 
+i.e. the most recent data is YYYY-MM-DD.
+
+The `team` and `model` in this file must match the `team` and `model` in the
+directory this file is in. Both `team` and `model` should be less than 20 characters, alpha-numeric and underscores only, with no spaces or hyphens. Forecast files need to contain forecasts in a standard long format, which is described in a separate entry
