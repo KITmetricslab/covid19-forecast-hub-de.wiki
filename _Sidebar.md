@@ -4,6 +4,6 @@
    * [Forecast Data Format](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Data-Format)
    * [Submission Format](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Submission-Format)
    * [Submission via github Website](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Upload-Submission-via-github-Website)
-   * [Submission via github and commandline](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Pull-Request-Protocols)
+   * [Submission via github and commandline](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Submission-via-github-and-commandline)
    * [Troubleshooting Pull Requests](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Troubleshooting-Pull-Requests)
    * [Validation Checks](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Validation-Checks)
