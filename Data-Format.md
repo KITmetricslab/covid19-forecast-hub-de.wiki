@@ -3,7 +3,7 @@ _This is an adapted version of materials provided by the US COVID-19 Forecast Hu
 Most groups are providing their forecasts in a quantile-based format. We are using a general data model developed for the [US COVID-19 Forecast Hub](https://github.com/reichlab/covid19-forecast-hub#data-model). The tabular version of the data model is a simple, long-form data format, with six required columns and several optional columns:
 
 ![example](https://user-images.githubusercontent.com/25206417/83005665-605fca00-a011-11ea-9c97-bbc153411f6b.JPG)
-_You can find a template [here](https://github.com/KITmetricslab/covid19-forecast-hub-de/blob/master/template/2020-06-01-Germany-ABC-exampleModel1.csv) or consider existing forecasts in the [`data-processed`](https://github.com/KITmetricslab/covid19-forecast-hub-de/tree/master/data-processed) folder._
+You can find a template [here](https://github.com/KITmetricslab/covid19-forecast-hub-de/blob/master/template/2020-06-01-Germany-ABC-exampleModel1.csv) or consider existing forecasts in the [`data-processed`](https://github.com/KITmetricslab/covid19-forecast-hub-de/tree/master/data-processed) folder.
 
 ### `forecast_date`
 
