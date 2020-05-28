@@ -5,8 +5,10 @@ Most groups are providing their forecasts in a quantile-based format. We are usi
 ![example](https://user-images.githubusercontent.com/25206417/83005665-605fca00-a011-11ea-9c97-bbc153411f6b.JPG)
 _You can find an example forecast in [this folder](https://github.com/KITmetricslab/covid19-forecast-hub-de/tree/master/data-processed/ABC-exampleModel1)._
 
-* `forecast_date`: the date on which the submitted forecast data was made available in `YYYY-MM-DD` format. This will typically be the date on which the model finishes running and produces the standard formatted file. `forecast_date `should correspond and be redundant with the date in the filename, but is included here by request from some analysts. We will enforce that the forecast_date for a file must be either the date on which the file was submitted to the repository or the previous day. Exceptions will be made for legitimate extenuating circumstances.
-* `target`: Values in the `target` column must be a character (string) and be one of the 
+# `forecast_date`
+the date on which the submitted forecast data was made available in `YYYY-MM-DD` format. This will typically be the date on which the model finishes running and produces the standard formatted file. `forecast_date `should correspond and be redundant with the date in the filename, but is included here by request from some analysts. We will enforce that the forecast_date for a file must be either the date on which the file was submitted to the repository or the previous day. Exceptions will be made for legitimate extenuating circumstances.
+
+# `target`: Values in the `target` column must be a character (string) and be one of the 
 following specific targets:
 
 - "N day ahead cum death" where N is a number between -1 and 130
