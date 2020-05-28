@@ -1,4 +1,4 @@
-We encourage teams to submit a license together with their forecasts and include them in in the respective subfolders of `data-processed`.
+We encourage teams to submit a license together with their forecasts and include them in the respective subfolders of `data-processed`.
 
 Some licenses that are being used include the following. You can find templates via the provided links:
 
