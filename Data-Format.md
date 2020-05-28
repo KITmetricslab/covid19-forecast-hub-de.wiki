@@ -6,7 +6,17 @@ Most groups are providing their forecasts in a quantile-based format. We are usi
 _You can find an example forecast in [this folder](https://github.com/KITmetricslab/covid19-forecast-hub-de/tree/master/data-processed/ABC-exampleModel1)._
 
 * `forecast_date`: the date on which the submitted forecast data was made available in `YYYY-MM-DD` format. This will typically be the date on which the model finishes running and produces the standard formatted file. `forecast_date `should correspond and be redundant with the date in the filename, but is included here by request from some analysts. We will enforce that the forecast_date for a file must be either the date on which the file was submitted to the repository or the previous day. Exceptions will be made for legitimate extenuating circumstances.
-* `target`: a unique id for the target
+* `target`: Values in the `target` column must be a character (string) and be one of the 
+following specific targets:
+
+- "N day ahead cum death" where N is a number between -1 and 130
+- "N day ahead inc death" where N is a number between -1 and 130
+- "N wk ahead cum death"  where N is a number between -1 and  20
+- "N wk ahead inc death"  where N is a number between -1 and  20
+
+For week-ahead forecasts, we will use the specification of epidemiological weeks (EWs) [defined by the US CDC](https://wwwn.cdc.gov/nndss/document/MMWR_Week_overview.pdf). 
+There are standard software packages to convert from dates to epidemic weeks and vice versa. E.g. [MMWRweek](https://cran.r-project.org/web/packages/MMWRweek/) for R and [pymmwr](https://pypi.org/project/pymmwr/) and [epiweeks](https://pypi.org/project/epiweeks/) for Python. *Additional targets will be added after further consultation with interested teams.*
+
 * `target_end_date`: the date corresponding to the end time of the target, in `YYYY-MM-DD` format. E.g. if the target is `"1 wk ahead inc death"` and this forecast is submitted on Monday `2020-04-20`, then this field should correspond to the Saturday that ends the current week `2020-04-25`. See details about date formatting in the section [Submission Format](https://github.com/dwolffram/covid19-forecast-hub-de/wiki/Submission-Format).
 * `location`: a unique id for the location (we have standardized to FIPS codes, see details [here](https://github.com/dwolffram/covid19-forecast-hub-de/wiki/Submission-Format#location).)
 * `location_name`: (optional) if desired to have a human-readable name for the location, this column may be specified. Note that the location column will be considered to be authoritative and for programmatic reading and importing of data, this column will be ignored.
