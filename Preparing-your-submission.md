@@ -34,10 +34,11 @@ The metadata file should have the following format
     
 ### License (optional)
 
-If you would like to include a license file, 
-please use the following format
+We encourage you to include a license file, please use the following format
 
     LICENSE-team.txt
+
+Links to some commonly used licenses can be found [here](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Licensing).
 
 ### Forecast files
 
