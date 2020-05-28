@@ -37,7 +37,7 @@ one of either `"point"`, `"quantile"` or `"observed"`. Note that `"observed"` is
 
 ### `quantile`
 
-a value between 0 and 1 (inclusive), stating which quantile is displayed in this row. if `type=="point"` or `type == "observed"` then `NA`.
+a value between 0 and 1 (inclusive), stating which quantile is displayed in this row. if `type=="point"` or `type == "observed"` then `NA`. We encourage all groups to make available the following 23 quantiles for each distribution: 0.01, 0.025, 0.05, 0.1, ..., 0.95, 0.975, 0.99.
 
 ### `value`
 
