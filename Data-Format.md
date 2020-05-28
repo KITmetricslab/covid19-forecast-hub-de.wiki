@@ -1,6 +1,6 @@
 _This is an adapted version of materials provided by the US COVID-19 Forecast Hub under the MIT license (https://github.com/reichlab/covid19-forecast-hub#data-model)_
 
-Most groups are providing their forecasts in a quantile-based format. We are using a general data model developed for the [US COVID-19 Forecast Hub](https://github.com/reichlab/covid19-forecast-hub#data-model). The tabular version of the data model is a simple, long-form data format, with six required columns and several optional columns:
+Most groups are providing their forecasts in a quantile-based format. We are using a general data model developed for the [US COVID-19 Forecast Hub](https://github.com/reichlab/covid19-forecast-hub#data-model). The tabular version of the data model is a simple, long-form data format, with six required columns and one optional column:
 
 ![example](https://user-images.githubusercontent.com/25206417/83005665-605fca00-a011-11ea-9c97-bbc153411f6b.JPG)
 You can find a template [here](https://github.com/KITmetricslab/covid19-forecast-hub-de/blob/master/template/2020-06-01-Germany-ABC-exampleModel1.csv) or consider existing forecasts in the [`data-processed`](https://github.com/KITmetricslab/covid19-forecast-hub-de/tree/master/data-processed) folder. Files have to contain the following variables:
@@ -30,6 +30,10 @@ the date corresponding to the end time of the target, in `YYYY-MM-DD` format. E.
 
 A unique id for the location (we have standardized to FIPS codes, see details [here](https://github.com/dwolffram/covid19-forecast-hub-de/wiki/Submission-Format#location).)
 * `location_name`: (optional) if desired to have a human-readable name for the location, this column may be specified. Note that the location column will be considered to be authoritative and for programmatic reading and importing of data, this column will be ignored.
+
+### `location_name` (optional)
+
+Location name in a human-readable form. Note that we do not use this variable in our codes and treat `location` as the authoritative variable.
 
 ### `type`
 
