@@ -44,4 +44,4 @@ Templates of submission and metadata files along with some auxiliary data sets (
 
 ### `travis`
 
-Codes for automatic checks of submission using (Travis CI)[https://travis-ci.org/].
+Codes for automatic checks of submission using [Travis CI](https://travis-ci.org/).
