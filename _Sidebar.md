@@ -2,7 +2,6 @@
 2. [Foreacst Targets](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Forecast-targets)
 3. [Structure of the repository](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Structure-of-the-repository)
 4. [Preparing your submission](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Preparing-your-submission)
-   * [Forecast Targets](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Forecast-targets)
    * [Forecast Data Format](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Data-Format)
    * [Submission via github Website](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Upload-Submission-via-github-Website)
    * [Submission via github and commandline](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Submission-via-github-and-commandline)
