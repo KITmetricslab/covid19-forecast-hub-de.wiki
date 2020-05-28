@@ -21,7 +21,7 @@ Both team and model should be less than 15 characters and not include hyphens.
 
 ## Which files to submit?
 
-Submissions of teams comprise several types of files.
+Submissions of teams comprise several types of files. As an example you may consider the existing subfolder [data-processed/LANL-GrowthRate](https://github.com/KITmetricslab/covid19-forecast-hub-de/tree/master/data-processed/LANL-GrowthRate)
 
 ### Metadata 
 
