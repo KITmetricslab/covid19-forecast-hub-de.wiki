@@ -21,7 +21,7 @@ on day N after `forecast_date`.
 As an example, for day-ahead forecasts with a `forecast_date` of a Monday, a 1 day ahead cum death forecast corresponds to incident deaths on Tuesday, 2 day ahead to Wednesday, etc.... 
 
 
-#### "`N wk ahead cum death`"
+#### `"N wk ahead cum death`"
 
 This target is the cumulative number of deaths predicted by the model up to 
 and including N weeks after `forecast_date`. 
@@ -31,7 +31,7 @@ For week-ahead forecasts with `forecast_date` of Sunday or Monday of EW12, a 1 w
 A week-ahead forecast should represent the cumulative number of deaths reported on the Saturday of a given epiweek.
 
 
-#### "`N wk ahead inc death`"
+#### `"N wk ahead inc death`"
 
 This target is the incident (weekly) number of deaths predicted by the model 
 during the week that is N weeks after `forecast_date`. 
