@@ -58,3 +58,7 @@ i.e. the most recent data is YYYY-MM-DD.
 
 The `team` and `model` in this file must match the `team` and `model` in the
 directory this file is in. Both `team` and `model` should be less than 20 characters, alpha-numeric and underscores only, with no spaces or hyphens.
+
+## Checks performed upon submission
+
+Our system will perform a set of automated checks to make sure submissions correspond to the formatting rules. These are described in a [separate entry](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Validation-Checks).
