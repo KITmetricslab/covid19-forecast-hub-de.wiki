@@ -41,3 +41,7 @@ Truth data from various sources, with ECDC currently being the encouraged truth 
 ### `template`
 
 Templates of submission and metadata files along with some auxiliary data sets (e.g. on FIPS codes).
+
+### `travis`
+
+Codes for automatic checks of submission using (Travis CI)[https://travis-ci.org/].
