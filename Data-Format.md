@@ -25,10 +25,22 @@ There are standard software packages to convert from dates to epidemic weeks and
 ### `target_end_date`:
 
 the date corresponding to the end time of the target, in `YYYY-MM-DD` format. E.g. if the target is `"1 wk ahead inc death"` and this forecast is submitted on Monday `2020-04-20`, then this field should correspond to the Saturday that ends the current week `2020-04-25`. See details about date formatting in the section [Submission Format](https://github.com/dwolffram/covid19-forecast-hub-de/wiki/Submission-Format).
-* `location`: a unique id for the location (we have standardized to FIPS codes, see details [here](https://github.com/dwolffram/covid19-forecast-hub-de/wiki/Submission-Format#location).)
+
+### `location`
+
+A unique id for the location (we have standardized to FIPS codes, see details [here](https://github.com/dwolffram/covid19-forecast-hub-de/wiki/Submission-Format#location).)
 * `location_name`: (optional) if desired to have a human-readable name for the location, this column may be specified. Note that the location column will be considered to be authoritative and for programmatic reading and importing of data, this column will be ignored.
-* `type`: one of either `"point"`, `"quantile"` or `"observed"`. Note that `"observed"` is not a permitted value in the US Forecast Hub. We added it to be able to store the last two observed values along with the forecasts (e.g. with `target = "-1 wk ahead inc death"` and `target = "0 wk ahead inc death"`). This can help identify differences in ground truth values between different forecasts, which may be the reason for systematic shifts between them.
-* `quantile`: a value between 0 and 1 (inclusive), stating which quantile is displayed in this row. if `type=="point"` or `type == "observed"` then `NA`.
-* `value`: a numeric value representing the value of the quantile function evaluated at the probability specified in quantile
+
+### `type`
+
+one of either `"point"`, `"quantile"` or `"observed"`. Note that `"observed"` is not a permitted value in the US Forecast Hub. We added it to be able to store the last two observed values along with the forecasts (e.g. with `target = "-1 wk ahead inc death"` and `target = "0 wk ahead inc death"`). This can help identify differences in ground truth values between different forecasts, which may be the reason for systematic shifts between them.
+
+### `quantile`
+
+a value between 0 and 1 (inclusive), stating which quantile is displayed in this row. if `type=="point"` or `type == "observed"` then `NA`.
+
+### `value`
+
+a numeric value representing the value of the quantile function evaluated at the probability specified in quantile
 
 For example, if `quantile` is 0.3 and `value` is 10, then this row is saying that the 30th percentile of the distribution is 10. If `type` is `"point"` and `value` is 15, then this row is saying that the point estimate from this model is 15. If `type` is `"observed"` and `value` is 15, then this row is saying that the respective value has already been observed and is 15.
