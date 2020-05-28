@@ -37,7 +37,7 @@ please use the following format
 
 ### Forecast files
 
-Each forecast file within the subdirectory should have the following format
+Forecast files contain forecasts in a standard long format described [in a separate entry](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Data-Format). Each such file should be named using the following convention:
 
     YYYY-MM-DD-Germany-team-model.csv
     
@@ -53,4 +53,4 @@ The date YYYY-MM-DD is the date the forecasts were made from your model,
 i.e. the most recent data is YYYY-MM-DD.
 
 The `team` and `model` in this file must match the `team` and `model` in the
-directory this file is in. Both `team` and `model` should be less than 20 characters, alpha-numeric and underscores only, with no spaces or hyphens. Forecast files need to contain forecasts in a standard long format, which is described in a separate entry
+directory this file is in. Both `team` and `model` should be less than 20 characters, alpha-numeric and underscores only, with no spaces or hyphens. Forecast files need to contain forecasts in a standard long format, which is described in a [separate entry]().
