@@ -1,6 +1,6 @@
 _This is an adapted version of materials provided by the US COVID-19 Forecast Hub under the MIT license (https://github.com/reichlab/covid19-forecast-hub#data-model)_
 
-Most groups are providing their forecasts in a quantile-based format. We are using a general data model developed for the [US COVID-19 Forecast Hub]((https://github.com/reichlab/covid19-forecast-hub#data-model))_ that can be used to represent all of the forecasts that have been made publicly available. The tabular version of the data model is a simple, long-form data format, with six required columns and several optional columns:
+Most groups are providing their forecasts in a quantile-based format. We are using a general data model developed for the [US COVID-19 Forecast Hub](https://github.com/reichlab/covid19-forecast-hub#data-model)_ that can be used to represent all of the forecasts that have been made publicly available. The tabular version of the data model is a simple, long-form data format, with six required columns and several optional columns:
 
 ![example](https://user-images.githubusercontent.com/25206417/83005665-605fca00-a011-11ea-9c97-bbc153411f6b.JPG)
 _You can find an example forecast in [this folder](https://github.com/KITmetricslab/covid19-forecast-hub-de/tree/master/data-processed/ABC-exampleModel1)._
