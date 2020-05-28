@@ -11,8 +11,7 @@ The date on which the submitted forecast data was made available in `YYYY-MM-DD`
 
 ### `target`
 
-Values in the `target` column must be a character (string) and be one of the 
-following specific targets:
+Values in the `target` column must be a character (string) and be one of the following specific targets (details on the definition of the targets can be found [here](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Forecast-targets)):
 
 - `"N day ahead cum death"` where N is a number between -1 and 130
 - `"N day ahead inc death"` where N is a number between -1 and 130
