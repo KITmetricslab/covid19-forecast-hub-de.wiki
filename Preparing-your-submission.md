@@ -2,6 +2,10 @@ _This is an adapted version of [materials](https://github.com/reichlab/covid19-f
 
 This page is intended to provide teams with all the information they need to submit forecasts.
 
+## How to move files to the repository?
+
+As an external contributor you cannot upload files directly. Instead, you need to create a fork and submit your files via a pull request. This will also trigger our validation scripts to check the data format. We provide a [step-by-step explanation](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Submission-via-github-and-commandline) on how to do this using only the user interface of the github website and a [shorter explanation](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Submission-via-github-and-commandline) for more experienced github users.
+
 ## Where to store forecasts?
 
 Forecasts submitted directly by teams need to go to the [data-processed/](data-processed/) folder. For each combination of team and model (teams can in principle submit forecasts from several models), a subdirectory of the form
@@ -53,4 +57,4 @@ The date YYYY-MM-DD is the date the forecasts were made from your model,
 i.e. the most recent data is YYYY-MM-DD.
 
 The `team` and `model` in this file must match the `team` and `model` in the
-directory this file is in. Both `team` and `model` should be less than 20 characters, alpha-numeric and underscores only, with no spaces or hyphens. Forecast files need to contain forecasts in a standard long format, which is described in a [separate entry]().
+directory this file is in. Both `team` and `model` should be less than 20 characters, alpha-numeric and underscores only, with no spaces or hyphens.
