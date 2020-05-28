@@ -44,17 +44,4 @@ A week-ahead forecast should represent the total number of incident deaths withi
 This target is the incident (daily) number of deaths predicted by the model
 on day N after `forecast_date`.
 
-As an example, for day-ahead forecasts with a `forecast_date` of a Monday, a 1 day ahead inc hosp forecast corresponds to the number of incident hospitalizations on Tuesday, 2 day ahead to Wednesday, etc.... 
-
-
-### `target_end_date`
-
-Values in the `target_end_date` column must be a date in the format
-
-    YYYY-MM-DD
-    
-This is the date for the forecast `target`. 
-For "# day" targets, `target_end_date` will be # days after `forecast_date`.
-For "# wk" targets, `target_end_date` will be the Saturday at the end of the 
-week time period.
-
+As an example, for day-ahead forecasts with a `forecast_date` of a Monday, a 1 day ahead inc hosp forecast corresponds to the number of incident hospitalizations on Tuesday, 2 day ahead to Wednesday, etc.
