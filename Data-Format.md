@@ -18,8 +18,7 @@ Values in the `target` column must be a character (string) and be one of the fol
 - `"N wk ahead cum death"`  where N is a number between -1 and  20
 - `"N wk ahead inc death"`  where N is a number between -1 and  20
 
-For week-ahead forecasts, we will use the specification of epidemiological weeks (EWs) [defined by the US CDC](https://wwwn.cdc.gov/nndss/document/MMWR_Week_overview.pdf). 
-There are standard software packages to convert from dates to epidemic weeks and vice versa. E.g. [MMWRweek](https://cran.r-project.org/web/packages/MMWRweek/) for R and [pymmwr](https://pypi.org/project/pymmwr/) and [epiweeks](https://pypi.org/project/epiweeks/) for Python. *Additional targets will be added after further consultation with interested teams.*
+*Additional targets will be added after further consultation with interested teams.*
 
 ### `target_end_date`:
 
