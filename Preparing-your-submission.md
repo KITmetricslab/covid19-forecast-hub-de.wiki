@@ -4,7 +4,7 @@ This page is intended to provide teams with all the information they need to sub
 
 ## How to move files to the repository?
 
-As an external contributor you cannot upload files directly. Instead, you need to create a fork and submit your files via a pull request. This will also trigger our validation scripts to check the data format. We provide a [step-by-step explanation](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Submission-via-github-and-commandline) on how to do this using only the user interface of the github website and a [shorter explanation](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Submission-via-github-and-commandline) for more experienced github users.
+For technical reasons, submission by external contributors will not be done by direct upload/push to the repository. Instead, you need to create a fork and submit your files via a pull request. This will also trigger our validation scripts to check the data format. We provide a [step-by-step explanation](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Submission-via-github-and-commandline) on how to do this using only the user interface of the github website and a [shorter explanation](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Submission-via-github-and-commandline) for more experienced github users.
 
 ## Where to store forecasts?
 
