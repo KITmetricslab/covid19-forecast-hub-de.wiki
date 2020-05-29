@@ -41,7 +41,7 @@ Links to some commonly used licenses can be found [here](https://github.com/KITm
 
 ### Forecast files
 
-Forecast files contain forecasts in a standard long format described [in a separate entry](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Data-Format). As an example consider this [template](https://github.com/KITmetricslab/covid19-forecast-hub-de/blob/master/template/2020-06-01-Germany-ABC-exampleModel1.csv) or the existing forecast files in [`data-processed`](https://github.com/KITmetricslab/covid19-forecast-hub-de/tree/master/data-processed). Each such file should be named using the following convention:
+Forecast files contain forecasts in a standard long format described [in a separate entry](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Forecast-Data-Format). As an example consider this [template](https://github.com/KITmetricslab/covid19-forecast-hub-de/blob/master/template/2020-06-01-Germany-ABC-exampleModel1.csv) or the existing forecast files in [`data-processed`](https://github.com/KITmetricslab/covid19-forecast-hub-de/tree/master/data-processed). Each such file should be named using the following convention:
 
     YYYY-MM-DD-Germany-team-model.csv
     
