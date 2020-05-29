@@ -1,5 +1,7 @@
 *This entry is an adapted version of materials provided by the US COVID-19 Forecast Hub under the MIT license (https://github.com/reichlab/covid19-forecast-hub/blob/master/data-processed/R_forecast_file_validation.md)*
 
+Upon submission, your forecast files will be [checked automatically](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Validation-Checks) using the Python script [test_formatting.py](https://github.com/KITmetricslab/covid19-forecast-hub-de/blob/master/code/validation/test-formatting.py). You can find [instructions on how to run these checks locally](https://github.com/reichlab/covid19-forecast-hub/wiki/Validation-Checks) on the page of the US Forecast Hub.
+
 For those familiar with R (but not python), there is a separate set of tests that **may** be useful to diagnose data formatting issues in [functions_plausibility.R](../code/validation/R-scripts/functions_plausibility.R).
 We have tried to keep these in sync with the python checks automatically run during a pull request, but **cannot guarantee perfect agreement.** If you discover discrepancies, [let us know](https://github.com/KITmetricslab/covid19-forecast-hub-de/issues) and we will try to address them.
 
