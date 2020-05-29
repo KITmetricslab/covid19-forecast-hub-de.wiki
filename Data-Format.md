@@ -22,11 +22,11 @@ Values in the `target` column must be a character (string) and be one of the fol
 
 ### `target_end_date`:
 
-the date corresponding to the end time of the target, in `YYYY-MM-DD` format. E.g. if the target is `"1 wk ahead inc death"` and this forecast is submitted on Monday `2020-04-20`, then this field should correspond to the Saturday that ends the current week `2020-04-25`. See details about the handling of `target_end_data` in the [overview of forecast targets](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Forecast-targets).
+the date corresponding to the end time of the target, in `YYYY-MM-DD` format. E.g. if the target is `"1 wk ahead inc death"` and this forecast is submitted on Monday `2020-04-20`, then this field should correspond to the Saturday that ends the current week `2020-04-25`. See details about the handling of `target_end_date` for week-ahead-targets in the [overview of forecast targets](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Forecast-targets).
 
 ### `location`
 
-A unique id for the location (we have standardized to FIPS codes, see details [here](https://github.com/dwolffram/covid19-forecast-hub-de/wiki/Submission-Format#location).)
+A unique id for the location (we use standardized to FIPS codes as in the US hub. For more information see [here](https://en.wikipedia.org/wiki/List_of_FIPS_region_codes_(G%E2%80%93I)#GM:_Germany) or use our [csv mapping names of German Länder to FIPS codes](https://github.com/KITmetricslab/covid19-forecast-hub-de/blob/master/template/state_codes_germany.csv).)
 * `location_name`: (optional) if desired to have a human-readable name for the location, this column may be specified. Note that the location column will be considered to be authoritative and for programmatic reading and importing of data, this column will be ignored.
 
 ### `location_name` (optional)
