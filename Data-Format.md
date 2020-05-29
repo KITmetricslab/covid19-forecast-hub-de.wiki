@@ -22,7 +22,7 @@ Values in the `target` column must be a character (string) and be one of the fol
 
 ### `target_end_date`:
 
-the date corresponding to the end time of the target, in `YYYY-MM-DD` format. E.g. if the target is `"1 wk ahead inc death"` and this forecast is submitted on Monday `2020-04-20`, then this field should correspond to the Saturday that ends the current week `2020-04-25`. See details about date formatting in the section [Submission Format](https://github.com/dwolffram/covid19-forecast-hub-de/wiki/Submission-Format).
+the date corresponding to the end time of the target, in `YYYY-MM-DD` format. E.g. if the target is `"1 wk ahead inc death"` and this forecast is submitted on Monday `2020-04-20`, then this field should correspond to the Saturday that ends the current week `2020-04-25`. See details about the handling of `target_end_data` in the [overview of forecast targets](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Forecast-targets).
 
 ### `location`
 
