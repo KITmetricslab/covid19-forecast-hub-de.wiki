@@ -5,7 +5,7 @@ We currently focus on national-level COVID-19 death forecasts (i.e. for the whol
 For week-ahead forecasts, we will use the specification of epidemiological weeks (EWs) [defined by the US CDC](https://wwwn.cdc.gov/nndss/document/MMWR_Week_overview.pdf). 
 There are standard software packages to convert from dates to epidemic weeks and vice versa. E.g. [MMWRweek](https://cran.r-project.org/web/packages/MMWRweek/) for R and [pymmwr](https://pypi.org/project/pymmwr/) and [epiweeks](https://pypi.org/project/epiweeks/) for Python.
 
-There is also [a csv file](https://github.com/KITmetricslab/covid19-forecast-hub-de/blob/master/template/covid19-death-forecast-dates.csv) describing forecast collection dates and dates to which the different week-ahead forecasts refer.
+There is also [a csv file](https://github.com/KITmetricslab/covid19-forecast-hub-de/blob/master/template/covid19-death-forecast-dates.csv) providing the start and end dates for one-week-ahead forecasts at the respective forecast dates (which we assume to be Mondays, in line with the weekly submission deadlines).
 
 Note that we also encourage teams to provide the last two observed values for each forecast target with `type = "observed"` and `target = "-1 <wk or day> ahead <target>"` or `"0 <wk or day> ahead <target>"`.
 
