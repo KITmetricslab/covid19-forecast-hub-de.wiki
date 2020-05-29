@@ -1,5 +1,5 @@
 # Current Validation checks
-Validation of data in the data-processed directory is performed by the function test-formatting.py. This function performs the following checks:
+Each pull request to our repository triggers an automated validation of the formatting requirements for forecast files in the [data-processed](https://github.com/KITmetricslab/covid19-forecast-hub-de/tree/master/data-processed). These are implemented in the script [test-formatting.py](https://github.com/KITmetricslab/covid19-forecast-hub-de/blob/master/code/validation/test-formatting.py). Specifically, the following checks are performed:
 
 * validates header
   * checks for required columns: location, target, type, quantile, value, forecast_date, target_end_date
