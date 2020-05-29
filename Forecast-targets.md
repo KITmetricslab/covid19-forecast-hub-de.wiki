@@ -2,6 +2,8 @@ _The following is based on an ecerpt of materials provided by the US COVID-19 Fo
 
 We currently focus on national-level COVID-19 death forecasts (i.e. for the whole of Germany). We intend to add other targets, including targets stratified by Bundesland, in the near future. The following describes how the targets for incident and cumulative deaths are defined.
 
+**Forecasts should be updated in a weekly rhythm, with new forecasts added on Mondays (before 11.59 pm).** We also accept forecasts uploaded on other days of the week (not more than one per day), but these will not be included in visualizations or ensemble forecasts.
+
 For week-ahead forecasts, we will use the specification of epidemiological weeks (EWs) [defined by the US CDC](https://wwwn.cdc.gov/nndss/document/MMWR_Week_overview.pdf). 
 There are standard software packages to convert from dates to epidemic weeks and vice versa. E.g. [MMWRweek](https://cran.r-project.org/web/packages/MMWRweek/) for R and [pymmwr](https://pypi.org/project/pymmwr/) and [epiweeks](https://pypi.org/project/epiweeks/) for Python.
 
