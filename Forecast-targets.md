@@ -1,6 +1,6 @@
 _The following is based on an ecerpt of materials provided by the US COVID-19 Forecast Hub under the MIT license (https://github.com/reichlab/covid19-forecast-hub/blob/master/data-processed/README.md)_
 
-We currently focus on national-level COVID-19 death forecasts (i.e. for the whole of Germany). We intend to add other targets, including targets stratified by Bundesland, in the near future. The following describes how the targets for incident and cumulative deaths are defined.
+We currently focus on **national-level COVID-19 death forecasts** (i.e. for the whole of Germany). We intend to add other targets, including targets stratified by Bundesland, in the near future. The following describes how the targets for incident and cumulative deaths are defined.
 
 **Forecasts should be updated in a weekly rhythm, with new forecasts added on Mondays (before 11.59 pm).** We also accept forecasts uploaded on other days of the week (not more than one per day), but these will not be included in visualizations or ensemble forecasts.
 
