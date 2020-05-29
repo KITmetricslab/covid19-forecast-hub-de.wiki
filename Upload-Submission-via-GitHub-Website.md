@@ -1,6 +1,6 @@
 As an external contributor you cannot upload files directly. Instead, you need to create a fork and submit your files via a pull request. This will also trigger our validation scripts to check the data format.
 
-Here we guide you through the process of submitting forecasts using the github website (if you are familiar with github you may prefer to submit by using git in the command line, see [here](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Submission-via-github-and-commandline)). We assume that you already have your forecasts in the [required submission format](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Submission-Format).
+Here we guide you through the process of submitting forecasts using the GitHub website (if you are familiar with GitHub you may prefer to submit by using git in the command line, see [here](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Submission-via-github-and-commandline)). We assume that you already have your forecasts in the [required submission format](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Submission-Format).
 
 If you've already commited your submission folder and want to add a new forecast, please see [Subsequent Submissions](#Subsequent-Submissions).
 
