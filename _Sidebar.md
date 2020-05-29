@@ -3,7 +3,7 @@
 3. [Preparing your submission](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Preparing-your-submission)
    * [Forecast Data Format](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Data-Format)
    * [Foreacst Targets](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Forecast-targets)
-   * [Checking your submission in R](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Checking-your-submission-in-R)
+   * [Checking your submission in Python or R](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Checking-your-submission-in-R)
    * [Submission via github Website](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Upload-Submission-via-github-Website)
    * [Submission via github and commandline](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Submission-via-github-and-commandline)
    * [Validation Checks](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Validation-Checks)
