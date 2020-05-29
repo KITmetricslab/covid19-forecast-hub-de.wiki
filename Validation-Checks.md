@@ -1,5 +1,5 @@
 # Current Validation checks
-Validation of data in the data-processed directory is performed by the function test-formatting.py. That function does these checks:
+Validation of data in the data-processed directory is performed by the function test-formatting.py. This function performs the following checks:
 
 * validates header
   * checks for required columns: location, target, type, quantile, value, forecast_date, target_end_date
