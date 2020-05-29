@@ -11,3 +11,4 @@ Welcome to the covid19-forecast-hub-de wiki!
    * [Automatic Validation Checks](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Validation-Checks)
    * [Troubleshooting Pull Requests](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Troubleshooting-Pull-Requests)
    * [Licensing](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Licensing)
+4. [Forecast Evaluation and Ensemble Building](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Forecast-evaluation-and-ensemble-building)
