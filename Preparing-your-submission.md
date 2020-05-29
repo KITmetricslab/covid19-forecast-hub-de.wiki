@@ -61,4 +61,4 @@ directory this file is in. Both `team` and `model` should no longer than 15 char
 
 ## Checks performed upon submission
 
-Our system will perform a set of automated checks to make sure submissions correspond to the formatting rules. These are described in a [separate entry](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Validation-Checks), see also the [instructions](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Checking-your-submission-in-R) on how to perform checks locally prior to submission.
+Our system will perform a set of automated checks to make sure submissions correspond to the formatting rules. These are described in a [separate entry](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Validation-Checks), see also the [instructions](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Checking-your-submission-using-Python-or-R) on how to perform checks locally prior to submission.
