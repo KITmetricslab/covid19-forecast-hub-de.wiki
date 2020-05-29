@@ -57,7 +57,7 @@ The date YYYY-MM-DD is the date the forecasts were made from your model,
 i.e. the most recent data is YYYY-MM-DD.
 
 The `team` and `model` in this file must match the `team` and `model` in the
-directory this file is in. Both `team` and `model` should be less than 20 characters, alpha-numeric and underscores only, with no spaces or hyphens.
+directory this file is in. Both `team` and `model` should no longer than 15 characters, alpha-numeric and underscores only, with no spaces or hyphens.
 
 ## Checks performed upon submission
 
