@@ -6,6 +6,6 @@
    * [Checking your submission in Python or R](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Checking-your-submission-in-R)
    * [Submission via github Website](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Upload-Submission-via-github-Website)
    * [Submission via github and commandline](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Submission-via-github-and-commandline)
-   * [Validation Checks](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Validation-Checks)
+   * [Automatic validation Checks](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Validation-Checks)
    * [Troubleshooting Pull Requests](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Troubleshooting-Pull-Requests)
    * [Licensing](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Licensing)
