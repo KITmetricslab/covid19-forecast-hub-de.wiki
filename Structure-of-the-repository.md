@@ -28,7 +28,7 @@ Within each subdirectory, there should be a metadata file, a license file
 
 ### `data_raw`
 
-The [data-processed/](https://github.com/KITmetricslab/covid19-forecast-hub-de/tree/master/data-processed) folder contains forecasts which have been made publicly available by research groups in their respective formats. R codes to process them to our standard format are stored in the respective subdirectories.
+The [data-raw/](https://github.com/KITmetricslab/covid19-forecast-hub-de/tree/master/data-raw) folder contains forecasts which have been made publicly available by research groups in their respective formats. R codes to process them to our standard format are stored in the respective subdirectories.
 
 ### `data-temp`
 
