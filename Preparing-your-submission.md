@@ -25,10 +25,9 @@ Submissions of teams comprise several types of files. As an example you may cons
 
 ### Metadata 
 
-Participating teams must provide a metadata file (see [example](https://github.com/KITmetricslab/covid19-forecast-hub-de/blob/master/data-processed/ABC-exampleModel1/metadata-ABC-exampleModel1.txt)), 
-including methodological detail about their approach.
+Participating teams must provide a metadata file (see [template](https://github.com/KITmetricslab/covid19-forecast-hub-de/blob/master/data-processed/ABC-exampleModel1/metadata-ABC-exampleModel1.txt) or this [example](https://github.com/KITmetricslab/covid19-forecast-hub-de/blob/master/data-processed/LANL-GrowthRate/metadata-LANL-GrowthRate.txt)), including methodological detail about their approach.
 
-The metadata file should have the following format
+The metadata file should follow the naming convention
 
     metadata-team-model.txt
     
