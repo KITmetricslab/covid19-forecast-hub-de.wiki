@@ -42,7 +42,7 @@ When it has completed successfully, your submission will be merged to the main r
 You can also find your pull request [here](https://github.com/KITmetricslab/covid19-forecast-hub-de/pulls). If you run into any problems, please refer to our [troubleshooting](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Troubleshooting-Pull-Requests) or get in touch!
 
 
-## Subsequent Submissions
+# Subsequent Submissions
 If you've already created your submission folder and want to add a new forecast, do the following:
 
 2b. In your fork navigate to your submission folder, for example `data-processed/ABC-exampleModel1`.
