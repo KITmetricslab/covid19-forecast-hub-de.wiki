@@ -11,6 +11,8 @@ There is also [a csv file](https://github.com/KITmetricslab/covid19-forecast-hub
 
 Note that we also encourage teams to provide the last two observed values for each forecast target with `type = "observed"` and `target = "-1 <wk or day> ahead <target>"` or `"0 <wk or day> ahead <target>"`. This is helpful to determine quickly which ground truth a model is using.
 
+In the following we briefly describe the four targets currently included.
+
 #### `"N day ahead cum death"`
 
 This target is the cumulative number of deaths predicted by the model for 
