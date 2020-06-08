@@ -1,3 +1,5 @@
+*The following is an adapted version of materials provided by the US Forecast Hub under the MIT license: https://github.com/reichlab/covid19-forecast-hub/wiki/Troubleshooting-Pull-Requests*
+
 1. Create a Pull Requests as explained [here](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Submission-via-github-and-commandline) or [here](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Upload-Submission-via-github-Website).
 2. Your PR should then appear [here](https://github.com/KITmetricslab/covid19-forecast-hub-de/pulls).
 3. Several minutes after submission of your PR, you will be able to check if your PR passed or failed.
