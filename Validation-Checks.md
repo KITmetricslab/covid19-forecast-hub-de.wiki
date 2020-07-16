@@ -27,6 +27,10 @@ Each pull request to our repository triggers an automated validation of the form
     ```
 
   * checks that `value` is an int or float
+  * checks that `type` is in
+    ```r
+    ["observed", "point", "quantile"]
+    ```
 
 * validates quantiles and values (i.e,. at the prediction level):
   * checks that entries in `value` are be non-decreasing as quantiles increase
