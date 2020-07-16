@@ -27,7 +27,7 @@ Each pull request to our repository triggers an automated validation of the form
     ```
 
   * checks that `value` is an int or float
-  * checks that `type` is in
+  * checks that `type` entry is in
     ```r
     ["observed", "point", "quantile"]
     ```
