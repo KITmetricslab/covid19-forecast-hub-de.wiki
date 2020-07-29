@@ -1,5 +1,11 @@
 _This is an adapted version of materials provided by the US COVID-19 Forecast Hub under the MIT license (https://github.com/reichlab/covid19-forecast-hub#data-model)_
 
+## Naming of files
+
+Forecasts for different types of forecasts (death, ICU use, cases) need to be stored in separate files for each type. The respective naming conventions are described [here](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Preparing-your-submission#forecast-files).
+
+## Structure of files
+
 Teams are asked to provide their forecasts in a quantile-based format (even though we also accept submissions containing only point forecasts). We are using a general data model developed for the [US COVID-19 Forecast Hub](https://github.com/reichlab/covid19-forecast-hub#data-model). The tabular version of the data model is a simple, long-form data format, with six required columns and one optional column:
 
 ![example](https://user-images.githubusercontent.com/25206417/83005665-605fca00-a011-11ea-9c97-bbc153411f6b.JPG)
