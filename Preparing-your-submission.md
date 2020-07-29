@@ -43,7 +43,9 @@ Links to some commonly used licenses can be found [here](https://github.com/KITm
 
 Forecast files contain forecasts in a standard long format described [in a separate entry](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Forecast-Data-Format). As an example consider this [template](https://github.com/KITmetricslab/covid19-forecast-hub-de/blob/master/template/2020-06-01-Germany-ABC-exampleModel1.csv) or the existing forecast files in [`data-processed`](https://github.com/KITmetricslab/covid19-forecast-hub-de/tree/master/data-processed). Each such file should be named using the following convention:
 
-    YYYY-MM-DD-Germany-team-model.csv
+    `YYYY-MM-DD-Germany-team-model.csv` for death forecasts (these used to be the only type covered by our platform)
+    `YYYY-MM-DD-Germany-team-model-ICU.csv` for ICU forecasts
+    `YYYY-MM-DD-Germany-team-model-case.csv` for case forecasts
     
 where
 
@@ -52,6 +54,7 @@ where
 - `DD` is the 2 digit day,
 - `team` is the teamname, and
 - `model` is the name of your model. 
+
 
 The date YYYY-MM-DD is the date the forecasts were made from your model, 
 i.e. the most recent data is YYYY-MM-DD.
