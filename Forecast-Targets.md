@@ -1,6 +1,8 @@
-_The following is based on an ecerpt of materials provided by the US COVID-19 Forecast Hub under the MIT license (https://github.com/reichlab/covid19-forecast-hub/blob/master/data-processed/README.md)_
+_The following is based on an excerpt of materials provided by the US COVID-19 Forecast Hub under the MIT license (https://github.com/reichlab/covid19-forecast-hub/blob/master/data-processed/README.md)_
 
-We currently focus on **national-level COVID-19 death forecasts** (i.e. for the whole of Germany), **both incident and cumulative**. We intend to add other targets, including targets stratified by Bundesland, in the near future. The following describes how the targets for incident and cumulative deaths are defined. Note that we currently treat the **ECDC data** available [here](https://www.ecdc.europa.eu/en/publications-data/download-todays-data-geographic-distribution-covid-19-cases-worldwide) as our ground truth for which forecasts should be made. Our R script to compute cumulative deaths can be found [here](https://github.com/KITmetricslab/covid19-forecast-hub-de/blob/master/data-truth/ECDC/ECDC.R). 
+We currently focus on **COVID-19 death forecasts** (national level and per Bundesland, by reporting date of death), **both incident and cumulative**. Moreover, we have recently introduced targets for ICU use and intend to add case forecasts in the near future. The following describes how the existing targets are defined.
+
+Note that for deaths we treat the data provided by [RKI](https://www.arcgis.com/home/item.html?id=f10774f1c63e40168479a1feb6c7ca74) (national level and Bundesländer) and [ECDC](https://www.ecdc.europa.eu/en/publications-data/download-todays-data-geographic-distribution-covid-19-cases-worldwide) (only national level) as our ground truth. We provide these in a time series format [here](https://github.com/KITmetricslab/covid19-forecast-hub-de/tree/master/data-truth/RKI). Note that for the RKI data this involves some processing as the original data are reported by notification of the case rather than death. Forecasts for ICU use refer to the [DIVI](https://www.divi.de/register/tagesreport) data which we provide in a time series format [here](https://github.com/KITmetricslab/covid19-forecast-hub-de/tree/master/data-truth/divi).
 
 **Forecasts should be updated in a weekly rhythm, with new forecasts added on Mondays (before 11.59 pm).** We also accept forecasts uploaded on other days of the week (not more than one per day), but these will not be included in visualizations or ensemble forecasts (submissions made on Friday through Sunday are used if no forecast was made available on Monday).
 
@@ -11,7 +13,7 @@ There is also [a csv file](https://github.com/KITmetricslab/covid19-forecast-hub
 
 Note that we also encourage teams to provide the last two observed values for each forecast target with `type = "observed"` and `target = "-1 <wk or day> ahead <target>"` or `"0 <wk or day> ahead <target>"`. This is helpful to determine quickly which ground truth a model is using.
 
-In the following we briefly describe the four targets currently included.
+In the following we briefly describe the targets currently included.
 
 #### `"N day ahead cum death"`
 
@@ -46,3 +48,24 @@ during the week that is N weeks after `forecast_date`.
 For week-ahead forecasts with `forecast_date` of Sunday or Monday of EW12, a 1 week ahead forecast corresponds to EW12 and should have `target_end_date` of the Saturday of EW12. For week-ahead forecasts with `forecast_date` of Tuesday through Saturday of EW12, a 1 week ahead forecast corresponds to EW13 and should have `target_end_date` of the Saturday of EW13. 
 
 A week-ahead forecast should represent the total number of incident deaths within a given epiweek (from Sunday through Saturday, inclusive).
+
+#### `"N wk ahead cum death`"
+
+This target is the cumulative number of deaths predicted by the model up to 
+and including N weeks after `forecast_date`. 
+
+#### `"N day ahead curr ICU`"
+
+This target is the current number of COVID-19 patients in intensive care N days ahead (variable `faelle_covid_aktuell` from the original DIVI data).
+
+#### `"N wk ahead curr ICU`"
+
+This target is the current number of COVID-19 patients in intensive care at the end (i.e. Saturday) of the Nth week ahead (variable `faelle_covid_aktuell` from the original DIVI data).
+
+#### `"N day ahead curr ventilated`"
+
+This target is the current number of COVID-19 patients under ventilation N days ahead (variable `faelle_covid_aktuell_beatmet` from the original DIVI data).
+
+#### `"N wk ahead curr ventilated`"
+
+This target is the current number of COVID-19 patients under ventilation at the end (i.e. Saturday) of the Nth week ahead (variable `faelle_covid_aktuell_beatmet` from the original DIVI data).
