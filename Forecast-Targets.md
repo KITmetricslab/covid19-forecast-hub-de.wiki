@@ -15,6 +15,10 @@ Note that we also encourage teams to provide the last two observed values for ea
 
 In the following we briefly describe the targets currently included.
 
+## Death forecasts
+
+The following targets need to be included in files dedicated to death forecasts. These should be named following the convention `YYYY-MM-DD-Germany-team-model.csv`.
+
 #### `"N day ahead cum death"`
 
 This target is the cumulative number of deaths predicted by the model for 
@@ -52,7 +56,11 @@ A week-ahead forecast should represent the total number of incident deaths withi
 #### `"N wk ahead cum death`"
 
 This target is the cumulative number of deaths predicted by the model up to 
-and including N weeks after `forecast_date`. 
+and including N weeks after `forecast_date`.
+
+## ICU forecasts
+
+The following targets need to be included in files dedicated to death forecasts. These should be named following the convention `YYYY-MM-DD-Germany-team-model-ICU.csv`.
 
 #### `"N day ahead curr ICU`"
 
