@@ -17,7 +17,7 @@ The date on which the submitted forecast data was made available in `YYYY-MM-DD`
 
 ### `target`
 
-Values in the `target` column must be a character (string) and be one of the following specific targets (details on the definition of the targets can be found [here](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Forecast-targets)):
+Values in the `target` column must be a character (string) and be one of the following specific targets (details on the definition of the targets can be found [here](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Forecast-targets)). *Note that death, case and ICU forecasts need to be stored in separate files*, see [here](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Preparing-your-submission#forecast-files).
 
 #### Death forecasts:
 
