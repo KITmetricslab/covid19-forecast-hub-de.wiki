@@ -26,7 +26,7 @@ Values in the `target` column must be a character (string) and be one of the fol
 - `"N wk ahead cum death"`  where N is a number between -1 and  20
 - `"N wk ahead inc death"`  where N is a number between -1 and  20
 
-#### Case forecasts:
+#### Case forecasts (to be added soon):
 
 - `"N day ahead cum case"` where N is a number between -1 and 130
 - `"N day ahead inc case"` where N is a number between -1 and 130
