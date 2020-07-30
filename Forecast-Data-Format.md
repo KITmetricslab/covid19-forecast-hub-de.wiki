@@ -19,15 +19,21 @@ The date on which the submitted forecast data was made available in `YYYY-MM-DD`
 
 Values in the `target` column must be a character (string) and be one of the following specific targets (details on the definition of the targets can be found [here](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Forecast-targets)):
 
+#### Death forecasts:
+
 - `"N day ahead cum death"` where N is a number between -1 and 130
 - `"N day ahead inc death"` where N is a number between -1 and 130
 - `"N wk ahead cum death"`  where N is a number between -1 and  20
 - `"N wk ahead inc death"`  where N is a number between -1 and  20
 
+#### Case forecasts:
+
 - `"N day ahead cum case"` where N is a number between -1 and 130
 - `"N day ahead inc case"` where N is a number between -1 and 130
 - `"N wk ahead cum case"`  where N is a number between -1 and  20
 - `"N wk ahead inc case"`  where N is a number between -1 and  20
+
+#### ICU forecasts:
 
 - `"N day ahead curr ICU"` where N is a number between -1 and 130
 - `"N day ahead curr ventilated"` where N is a number between -1 and 130
