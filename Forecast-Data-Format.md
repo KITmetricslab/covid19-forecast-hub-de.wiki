@@ -24,6 +24,16 @@ Values in the `target` column must be a character (string) and be one of the fol
 - `"N wk ahead cum death"`  where N is a number between -1 and  20
 - `"N wk ahead inc death"`  where N is a number between -1 and  20
 
+- `"N day ahead cum case"` where N is a number between -1 and 130
+- `"N day ahead inc case"` where N is a number between -1 and 130
+- `"N wk ahead cum case"`  where N is a number between -1 and  20
+- `"N wk ahead inc case"`  where N is a number between -1 and  20
+
+- `"N day ahead curr ICU"` where N is a number between -1 and 130
+- `"N day ahead curr ventilated"` where N is a number between -1 and 130
+- `"N wk ahead curr ICU"`  where N is a number between -1 and  20
+- `"N wk ahead curr ventilated"`  where N is a number between -1 and  20
+
 *Additional targets will be added after further consultation with interested teams.*
 
 ### `target_end_date`:
