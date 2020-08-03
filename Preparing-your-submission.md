@@ -45,7 +45,7 @@ Forecast files contain forecasts in a standard long format described [in a separ
 
 * `YYYY-MM-DD-Germany-team-model.csv` for death forecasts (these used to be the only type covered by our platform)
 * `YYYY-MM-DD-Germany-team-model-ICU.csv` for ICU forecasts
-* `YYYY-MM-DD-Germany-team-model-case.csv` for case forecasts (to be added soon)
+* `YYYY-MM-DD-Germany-team-model-case.csv` for case forecasts
     
 where
 
