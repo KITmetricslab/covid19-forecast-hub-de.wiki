@@ -53,10 +53,6 @@ For week-ahead forecasts with `forecast_date` of Sunday or Monday of EW12, a 1 w
 
 A week-ahead forecast should represent the total number of incident deaths within a given epiweek (from Sunday through Saturday, inclusive).
 
-#### `"N wk ahead cum death`"
-
-This target is the cumulative number of deaths predicted by the model up to 
-and including N weeks after `forecast_date`.
 
 
 ## Case forecasts
@@ -96,11 +92,6 @@ during the week that is N weeks after `forecast_date`.
 For week-ahead forecasts with `forecast_date` of Sunday or Monday of EW12, a 1 week ahead forecast corresponds to EW12 and should have `target_end_date` of the Saturday of EW12. For week-ahead forecasts with `forecast_date` of Tuesday through Saturday of EW12, a 1 week ahead forecast corresponds to EW13 and should have `target_end_date` of the Saturday of EW13. 
 
 A week-ahead forecast should represent the total number of incident cases within a given epiweek (from Sunday through Saturday, inclusive).
-
-#### `"N wk ahead cum case`"
-
-This target is the cumulative number of cases predicted by the model up to 
-and including N weeks after `forecast_date`.
 
 
 
