@@ -4,7 +4,7 @@ Each pull request to our repository triggers an automated validation of the form
 ### Checks applied to all files
 
 * validates file name
-  * checks that the format of the file name is `<date>-<team>-<model><possibly -ICU or -case>.csv`
+  * checks that the format of the file name is `<date>-<country>-<team>-<model><possibly -ICU or -case>.csv`
   * checks that the `<team>` part of the file name is the same as the name of the containing folder
 
 * validates header
