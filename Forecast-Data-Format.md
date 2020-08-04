@@ -26,8 +26,6 @@ Values in the `target` column must be a character (string) and be one of the fol
 - `"N wk ahead cum death"`  where N is a number between -1 and  20
 - `"N wk ahead inc death"`  where N is a number between -1 and  20
 
-These targets refer to the death numbers by date of notification as provided by [ECDC](https://www.ecdc.europa.eu/en/publications-data/download-todays-data-geographic-distribution-covid-19-cases-worldwide) (provided [here](https://github.com/KITmetricslab/covid19-forecast-hub-de/tree/master/data-truth/ECDC) in a time series format) and [RKI](https://www.arcgis.com/home/item.html?id=f10774f1c63e40168479a1feb6c7ca74) (for German Bundesländer; provided [here](https://github.com/KITmetricslab/covid19-forecast-hub-de/tree/master/data-truth/RKI) in a time series format).
-
 #### Case forecasts (to be added soon):
 
 - `"N day ahead cum case"` where N is a number between -1 and 130
