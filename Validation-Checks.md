@@ -4,7 +4,7 @@ Each pull request to our repository triggers an automated validation of the form
 ### Checks applied to all files
 
 * validates file name
-  * checks that the format of the file name is `<date>-<team>-<model><possibly -ICU>.csv`
+  * checks that the format of the file name is `<date>-<team>-<model><possibly -ICU or -case>.csv`
   * checks that the `<team>` part of the file name is the same as the name of the containing folder
 
 * validates header
@@ -12,12 +12,6 @@ Each pull request to our repository triggers an automated validation of the form
 
 * validates csv rows at the row level:
   * checks each row has same number of columns as header
-  * requires `location` to be one of the following FIPS codes:
-    ```r
-    ["GM", "GM01", "GM02", "GM03", "GM04", "GM05", "GM06", "GM07", "GM08", "GM09", "GM10", "GM11", "GM12", "GM13", "GM14", 
-    "GM15", "GM16"]
-    ```
-    The FIPS code - "Bundesland" mapping can be found [here](https://en.wikipedia.org/wiki/List_of_FIPS_region_codes_(G%E2%80%93I)#GM:_Germany).
   * validates `forecast_date` and `target_end_date` are dates of format `YYYY-MM-DD`
   * validates `"__ day ahead"` or `"__ week ahead"` increments in `target` are integers
   * validates values of `quantile` are int/float and from these 23 values:
@@ -27,10 +21,6 @@ Each pull request to our repository triggers an automated validation of the form
     ```
 
   * checks that `value` is an int or float
-  * checks that `type` entry is in
-    ```r
-    ["observed", "point", "quantile"]
-    ```
 
 * validates quantiles and values (i.e,. at the prediction level):
   * checks that entries in `value` are be non-decreasing as quantiles increase
@@ -51,6 +41,18 @@ The following checks are only applied to death forecast files, i.e. without the 
     paste(-1:20,  "wk ahead cum death")
     ```
 
+### Checks applied to case forecast files
+
+The following checks are only applied to case forecast files, i.e. without containing the `-case` tag at the end of the file name.
+
+* validates that `target` is one of the following:
+    ```r
+    paste(-1:130, "day ahead inc case")
+    paste(-1:130, "day ahead cum case")
+    paste(-1:20, "wk ahead inc case")
+    paste(-1:20, "wk ahead cum case")
+    ```
+
 ### Checks applied to ICU forecast files
 
 The following checks are only applied to ICU forecast files, i.e. without containing the `-ICU` tag at the end of the file name.
@@ -62,6 +64,23 @@ The following checks are only applied to ICU forecast files, i.e. without contai
     paste(-1:20, "wk ahead curr ICU")
     paste(-1:20, "wk ahead curr ventilated")
     ```
+
+### Checks of `location` variable
+
+The allowed entries for the variable `location` depend on the country indicated in the file name. For files containing `-Germany-` the following locations are allowed:
+    ```r
+    ["GM", "GM01", "GM02", "GM03", "GM04", "GM05", "GM06", "GM07", "GM08", "GM09", "GM10", "GM11", "GM12", "GM13", "GM14", 
+    "GM15", "GM16"]
+    ```
+    The FIPS code - "Bundesland" mapping can be found [here](https://github.com/KITmetricslab/covid19-forecast-hub-de/blob/master/template/state_codes_germany.csv) and on [Wikipedia](https://en.wikipedia.org/wiki/List_of_FIPS_region_codes_(G%E2%80%93I)#GM:_Germany).
+
+For files containing `-Poland-` the following locations are allowed:
+    ```r
+    ["PL", "PL72", "PL73", "PL74", "PL75", "PL76", "PL77", "PL78", "PL79", "PL80", "PL81", "PL82", "PL83", "PL84", "PL85", 
+    "PL86", "PL87"]
+    ```
+    The FIPS code - "Voivodeship" mapping can be found [here](https://github.com/KITmetricslab/covid19-forecast-hub-de/blob/master/template/state_codes_poland.csv) and [on Wikipedia](https://en.wikipedia.org/wiki/List_of_FIPS_region_codes_(G%E2%80%93I)#GM:_Germany).
+
 
 ### Metadata checks
 
