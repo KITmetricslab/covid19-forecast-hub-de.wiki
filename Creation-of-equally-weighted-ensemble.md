@@ -23,4 +23,4 @@ For now we take simple unweighted averages across models for each of the 23 fore
 
 ### Accounting for different underlying truth data
 
-We include both models using the ECDC data and models using the JHU data as their ground truth. To account for differences between these two truth data sets which might lead to misaligned forecasts of cumulative quantities we shift forecasts from models based on JHU data by the difference between the last observed cuulative numbers in the ECDC and JHU data.
+Our ensemble forecast refers to the eCDC truth data. However, we include both models using the ECDC data and models using the JHU data as their ground truth. To account for differences between these two truth data sets which might lead to misaligned forecasts of cumulative quantities we shift forecasts from models based on JHU data by the difference between the last observed cumulative numbers in the ECDC and JHU data.
