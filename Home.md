@@ -12,3 +12,4 @@ Welcome to the covid19-forecast-hub-de wiki!
    * [Troubleshooting Pull Requests](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Troubleshooting-Pull-Requests)
    * [Licensing](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Licensing)
 4. [Forecast Evaluation and Ensemble Building](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Forecast-evaluation-and-ensemble-building)
+   * [Creation of an equally weighted ensemble forecast](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Creation-of-equally-weighted-ensemble)
