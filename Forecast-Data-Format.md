@@ -49,7 +49,6 @@ the date corresponding to the end time of the target, in `YYYY-MM-DD` format. E.
 ### `location`
 
 A unique id for the location (we use standardized to FIPS codes as in the US hub. For more information see [here](https://en.wikipedia.org/wiki/List_of_FIPS_region_codes_(G%E2%80%93I)#GM:_Germany) or use our [csv mapping names of German Länder to FIPS codes](https://github.com/KITmetricslab/covid19-forecast-hub-de/blob/master/template/state_codes_germany.csv). For Polish vojvodeships see [here](https://en.wikipedia.org/wiki/List_of_FIPS_region_codes_(P%E2%80%93R)#PL:_Poland) or [this csv file](https://github.com/KITmetricslab/covid19-forecast-hub-de/blob/master/template/state_codes_poland.csv).)
-* `location_name`: (optional) if desired to have a human-readable name for the location, this column may be specified. Note that the location column will be considered to be authoritative and for programmatic reading and importing of data, this column will be ignored.
 
 ### `location_name` (optional)
 
