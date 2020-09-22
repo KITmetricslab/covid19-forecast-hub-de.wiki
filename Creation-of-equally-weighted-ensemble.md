@@ -19,8 +19,11 @@ The following criteria need to be met for inclusion into the EWA ensemble. Note 
 
 ### Averaging of quantiles
 
-For now we take simple unweighted averages across models for each of the 23 forecast quantiles.
+We produce two different versions of the ensemble to monitor their respective performance:
+
+* *Median ensemble:* The median across models for each of the 23 forecast quantiles. *Since 2020-09-21 this is the main ensemble*.
+* *Mean ensemble:* An unweighted arithmetic mean across models for each of the 23 forecast quantiles. *This has been our main ensemble until 2020-09-21*.
 
 ### Accounting for different underlying truth data
 
-Our ensemble forecast refers to the eCDC truth data. However, we include both models using the ECDC data and models using the JHU data as their ground truth. To account for differences between these two truth data sets which might lead to misaligned forecasts of cumulative quantities we shift forecasts from models based on JHU data by the difference between the last observed cumulative numbers in the ECDC and JHU data.
+Our ensemble forecast refers to the ECDC truth data. However, we include both models using the ECDC data and models using the JHU data as their ground truth. To account for differences between these two truth data sets which might lead to misaligned forecasts of cumulative quantities we shift forecasts from models based on JHU data by the difference between the last observed cumulative numbers in the ECDC and JHU data.
