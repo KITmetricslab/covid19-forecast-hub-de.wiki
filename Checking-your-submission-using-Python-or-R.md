@@ -2,6 +2,8 @@
 
 Upon submission, your forecast files will be [checked automatically](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Validation-Checks) using the Python script [test_formatting.py](https://github.com/KITmetricslab/covid19-forecast-hub-de/blob/master/code/validation/test-formatting.py).
 
+In addition to checking formal correctness we strongly encourage you to take a look a visualization of your final forecasts and do some visual plausibility checks. We created a [Shiny app](https://jobrac.shinyapps.io/app_check_submission/) to help you do so: 
+
 ## Local Checks with Python
 
 1. Clone the repository 
@@ -17,7 +19,7 @@ pip install git+https://github.com/reichlab/zoltpy/
 4. Validate with `python code/validation/test-formatting.py`
 
 ## Local Checks with R
-For those familiar with R (but not python), there is a separate set of tests that **may** be useful to diagnose data formatting issues in [functions_plausibility.R](https://github.com/KITmetricslab/covid19-forecast-hub-de/blob/master/code/validation/functions_plausibility.R).
+For those familiar with R (but not Python), there is a separate set of tests that **may** be useful to diagnose data formatting issues in [functions_plausibility.R](https://github.com/KITmetricslab/covid19-forecast-hub-de/blob/master/code/validation/functions_plausibility.R).
 We have tried to keep these in sync with the python checks automatically run during a pull request, but **cannot guarantee perfect agreement.** If you discover discrepancies, [let us know](https://github.com/KITmetricslab/covid19-forecast-hub-de/issues) and we will try to address them.
 
 As an example of using these tests from the base of the repository run
