@@ -94,7 +94,7 @@ For files containing `-Poland-` the following locations are allowed:
   * model_abbr needs to be distinct from any already existing model_abbr
 
 ### Execute checks locally
-To make debugging easier the automated validation of the formatting requirements for forecast files applied to each new submission can also be executed manually. This is done by executing the test-formatting.py file located in code/validation from the covid-19-forecast-hub-de directory and adding your model name (similar to the one used in the data-processed folder) as the first command line argument.
+To make debugging easier the automated validation of the formatting requirements for forecast files applied to each new submission can also be executed manually. This is done by running the test-formatting.py file located in code/validation from the covid-19-forecast-hub-de directory and adding your model name (similar to the one used in the data-processed folder) as the first command line argument.
  ```r
     ...\covid19-forecast-hub-de>python code/validation/test-formatting.py "kit-baseline"
  ```
