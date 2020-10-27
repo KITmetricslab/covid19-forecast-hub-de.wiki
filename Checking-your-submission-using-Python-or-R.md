@@ -16,7 +16,7 @@ git clone https://github.com/KITmetricslab/covid19-forecast-hub-de.git
 pip install pandas pymmwr click requests urllib3 selenium webdriver-manager python-dateutil pyyaml numpy
 pip install git+https://github.com/reichlab/zoltpy/
 ```
-4. Validate with `python code/validation/test-formatting.py`
+4. Validate with `python code/validation/test-formatting.py <folder name>`, where `<folder name>` could for instance be `KIT-baseline`. This will check all files in the respective subfolder `<folder name>` of `data-processed`. If you provide no folder name, all folders will be checked.
 
 ## Local Checks with R
 For those familiar with R (but not Python), there is a separate set of tests that **may** be useful to diagnose data formatting issues in [functions_plausibility.R](https://github.com/KITmetricslab/covid19-forecast-hub-de/blob/master/code/validation/functions_plausibility.R).
