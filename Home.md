@@ -8,6 +8,7 @@ Welcome to the covid19-forecast-hub-de wiki!
    * [Checking your submission in Python or R](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Checking-your-submission-using-Python-or-R)
    * [Submission via GitHub Website](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Upload-Submission-via-github-Website)
    * [Submission via GitHub and Commandline](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Submission-via-github-and-commandline)
+   * [Automated processing of forecasts available in external repositories](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Automated-processing-of-forecasts-available-in-external-repositories)
    * [Automatic Validation Checks](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Validation-Checks)
    * [Troubleshooting Pull Requests](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Troubleshooting-Pull-Requests)
    * [Licensing](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Licensing)
