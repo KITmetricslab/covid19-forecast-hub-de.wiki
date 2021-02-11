@@ -12,4 +12,4 @@
    * [Licensing](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Licensing)
 4. [Forecast Evaluation and Ensemble Building](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Forecast-evaluation-and-ensemble-building)
    * [Creation of an equally weighted ensemble forecast](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Creation-of-equally-weighted-ensemble)
-5. [Transitioning to the European COVIID19 Forecast Hub](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Transitioning-to-the-European-COVID19-Forecast-Hub)
+5. [Transitioning to the European COVID19 Forecast Hub](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Transitioning-to-the-European-COVID19-Forecast-Hub)
