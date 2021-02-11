@@ -1,3 +1,5 @@
+**This overview is preliminary as certain aspects are yet to be decided for the European Forecast Hub. We will add more details and references to updated documentation soon.**
+
 We here compile an overview of things to keep in mind when transitioning from the German and Polish to the European COVID-19 Forecast Hub.
 
 What stays the same:
