@@ -13,3 +13,4 @@ What changes:
 * At least in the beginning **only national level forecasts** are accepted (i.e. no Bundesländer and voivodeships).
 * **Location codes** have been changed to [ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2). This means you need to use `"DE"` for Germany and `"PL"` for Poland.
 * The **submission deadline** may be moved forward.
+* The **metadata format** will be updated and checked more strictly.
